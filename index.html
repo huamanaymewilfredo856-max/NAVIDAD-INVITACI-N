@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#102d25">
+<title>Invitación de Navidad | Una noche mágica</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="winter-scene" aria-hidden="true">
+  <div class="moon"></div><div class="mountain m1"></div><div class="mountain m2"></div>
+  <div class="forest"><i>🌲</i><i>🌲</i><i>🌲</i><i>🌲</i><i>🌲</i><i>🌲</i></div>
+  <div class="snow-ground"></div>
+  <span class="sky-star st1">✦</span><span class="sky-star st2">✧</span><span class="sky-star st3">✦</span>
+</div>
+<div class="vignette"></div>
+<div class="holiday-frame" aria-hidden="true">
+  <span class="holly h1">🎄</span><span class="holly h2">🎀</span>
+  <span class="holly h3">🎁</span><span class="holly h4">🔔</span>
+  <span class="frame-spark fs1">✦</span><span class="frame-spark fs2">✧</span>
+</div>
+<canvas id="effects" aria-hidden="true"></canvas>
+
+<main class="stage">
+  <header class="eyebrow"><span>ÉPOCA DE COMPARTIR</span><b>✦</b><span>MAGIA Y ALEGRÍA</span></header>
+
+  <section class="book-area" aria-label="Libro de invitación navideña">
+    <div class="book" id="book">
+      <div class="page-block"></div>
+      <div class="spread">
+        <article class="page left">
+          <div class="ornate">
+            <p class="micro">EN ESTA ÉPOCA TAN ESPECIAL</p>
+            <div class="divider">❄　✦　❄</div>
+            <h2>La magia de la Navidad<br>se disfruta mejor juntos</h2>
+            <p class="body-copy">Que las luces iluminen nuestros hogares,<br>que la alegría llene cada rincón<br>y que nunca falten motivos para sonreír.</p>
+            <p class="script">¡Celebremos la ilusión!</p>
+            <div class="icons">🎄　🎁　🔔</div><span class="number">01</span>
+          </div>
+        </article>
+        <article class="page right">
+          <div class="ornate">
+            <p class="micro">CON MUCHO CARIÑO TE INVITAMOS</p>
+            <figure class="family-photo"><img src="assets/familia-navidad.webp" alt="Familia y amigos compartiendo una cena navideña"><figcaption>La alegría de compartir</figcaption></figure>
+            <h2 class="gold-title">Una Navidad<br>inolvidable</h2>
+            <p class="body-copy">Una noche para compartir<br>abrazos, sonrisas y buenos deseos.</p>
+            <div class="divider">✧　♡　✧</div><span class="number">02</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="leaf leaf-a">
+        <div class="leaf-face front"><div class="ornate">
+          <p class="micro">RESERVA ESTA FECHA</p><div class="hero-icon">🎅</div>
+          <h2>¡Llegó la<br>Navidad!</h2><p class="body-copy">La temporada más bonita<br>del año merece una gran celebración.</p>
+          <span class="number">03</span></div></div>
+        <div class="leaf-face back"><div class="ornate">
+          <p class="micro">DÍA DE CELEBRACIÓN</p><div class="hero-icon">❄️</div>
+          <h2>Una fecha<br>para recordar</h2>
+          <p class="date">JUEVES<br><strong>24 · DICIEMBRE · 2026</strong></p>
+          <p class="body-copy">¡Te esperamos para compartir<br>la alegría de esta noche especial!</p>
+          <span class="number">04</span></div></div>
+      </div>
+
+      <div class="leaf leaf-b">
+        <div class="leaf-face front"><div class="ornate">
+          <p class="micro">HORA DE ENCENDER LA ALEGRÍA</p><div class="hero-icon">🕯️</div>
+          <h2>La cita es<br>a las</h2><p class="time">7:00 <small>P. M.</small></p>
+          <p class="body-copy">Ven con el corazón dispuesto<br>a disfrutar de una noche mágica.</p>
+          <span class="number">05</span></div></div>
+        <div class="leaf-face back"><div class="ornate">
+          <p class="micro">NOS ENCONTRAMOS EN</p><div class="hero-icon">🏡</div>
+          <h2>Jardín<br>Las Estrellas</h2>
+          <p class="body-copy">Salón de Eventos<br>Puerto Maldonado, Perú</p>
+          <div class="icons">🌟　🌲　🌟</div><span class="number">06</span>
+        </div></div>
+      </div>
+
+      <div class="leaf leaf-c">
+        <div class="leaf-face front"><div class="ornate">
+          <p class="micro">UN DETALLE ESPECIAL</p><div class="hero-icon">🎁</div>
+          <h2>Ven con tu<br>espíritu navideño</h2>
+          <p class="body-copy">Trae tu mejor sonrisa<br>y muchas ganas de compartir.<br>¡Los pequeños detalles hacen<br>grandes recuerdos!</p>
+          <span class="number">07</span></div></div>
+        <div class="leaf-face back"><div class="ornate last">
+          <p class="micro">PAZ, AMOR Y FELICIDAD</p><div class="big-heart">♡</div>
+          <h2>¡Feliz Navidad!</h2>
+          <p class="body-copy">Que la magia de esta noche<br>acompañe a tu familia<br>durante todo el año.</p>
+          <p class="script">Con cariño, te esperamos</p>
+          <div class="icons">🎄　❄️　🎁</div><span class="number">08</span>
+        </div></div>
+      </div>
+
+      <div class="cover" id="cover">
+        <div class="cover-front">
+          <div class="cover-art">
+            <div class="cover-stars">✦　❄　✦</div>
+            <p class="cover-micro">UNA INVITACIÓN ESPECIAL</p>
+            <div class="cover-tree">🎄</div>
+            <h1>Feliz<br><em>Navidad</em></h1>
+            <div class="gold-line"><span>✧</span></div>
+            <p class="cover-sub">UNA NOCHE MÁGICA PARA COMPARTIR</p>
+            <div class="cover-gifts">🎁　🔔　🎁</div>
+          </div>
+        </div>
+        <div class="cover-inside"><div class="ornate">
+          <p class="micro">CON ALEGRÍA EN EL CORAZÓN</p><div class="hero-icon">✨</div>
+          <h2>La Navidad<br>nos reúne</h2>
+          <p class="body-copy">Abre estas páginas<br>y descubre nuestra invitación.</p>
+        </div></div>
+      </div>
+      <div class="spine"></div>
+    </div>
+  </section>
+
+  <section class="controls">
+    <p id="status">El libro está cerrado… la magia está por comenzar.</p>
+    <div class="buttons">
+      <button id="replay" type="button">↻ VER DE NUEVO</button>
+      <button id="music" type="button" aria-pressed="false">♫ ACTIVAR MÚSICA</button>
+    </div>
+  </section>
+  <footer>QUE LA MAGIA DE LA NAVIDAD ILUMINE TU HOGAR</footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

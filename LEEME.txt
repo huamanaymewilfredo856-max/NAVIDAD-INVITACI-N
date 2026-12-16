@@ -1,0 +1,33 @@
+INVITACIÓN NAVIDEÑA — LIBRO 3D RESPONSIVE
+
+Contenido:
+- Libro que inicia completamente cerrado y se abre automáticamente.
+- 8 páginas con animación de paso de hojas.
+- Portada verde bosque con detalles dorados.
+- Paisaje nocturno invernal, montañas, árboles y luna.
+- Decoración navideña: árbol, regalos, Papá Noel, campanas y copos de nieve.
+- Nieve animada y chispas doradas al mover el mouse o tocar la pantalla.
+- Música ambiental original opcional, activada por el botón.
+- Diseño adaptable a teléfonos, tablets, laptops y computadoras.
+
+Cómo usar:
+1. Extrae todo el ZIP en una carpeta.
+2. Abre index.html con Chrome, Edge, Firefox o Safari.
+3. El libro aparece cerrado y empieza a abrirse automáticamente.
+4. Usa "VER DE NUEVO" para repetir la animación.
+5. Pulsa "ACTIVAR MÚSICA" si deseas escuchar la melodía.
+
+Datos ficticios editables:
+Jueves 24 de diciembre de 2026, 7:00 p. m.
+Jardín Las Estrellas, Puerto Maldonado, Perú.
+
+Personalización:
+Edita los textos directamente en index.html. Los colores, tamaños y animaciones
+se pueden modificar en style.css. Los tiempos de apertura están en script.js.
+No requiere instalación ni conexión para las animaciones. Las fuentes web pueden
+usar una alternativa local si no hay internet.
+
+Fotografía proporcionada por el usuario:
+- Se integró en una página interior del libro como fotografía enmarcada.
+- Archivo: assets/familia-navidad.webp
+- La imagen se adapta al tamaño de la página en teléfonos, tablets y computadoras.
